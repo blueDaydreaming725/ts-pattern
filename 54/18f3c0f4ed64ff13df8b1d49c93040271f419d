@@ -1,0 +1,29 @@
+src/types/DistributeUnions.ts
+  s_e04fe275481a9b::t_0d61ed43402b76 15-16,166-182,200-208,242-248
+tests/exhaustive-match.test.ts
+  s_9cc40a5a1f6db9::t_4005ca5f4f2cfc 1054-1065
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "5418f3c0f4ed64ff13df8b1d49c93040271f419d",
+  "prompts": {},
+  "sessions": {
+    "s_9cc40a5a1f6db9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "459a0859-223d-4b1f-91f2-4467673e4d9c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_e04fe275481a9b": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "e92d6573-f9ad-4fca-8c56-d614d42f410f",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
