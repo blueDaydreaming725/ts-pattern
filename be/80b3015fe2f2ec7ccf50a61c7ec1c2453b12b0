@@ -1,0 +1,19 @@
+tests/deep-exclude.test.ts
+  s_fedc676d0d922f::t_60d493c3170f7b 307-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "be80b3015fe2f2ec7ccf50a61c7ec1c2453b12b0",
+  "prompts": {},
+  "sessions": {
+    "s_fedc676d0d922f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234f7-52cb-7882-a1b4-0730126000de",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
